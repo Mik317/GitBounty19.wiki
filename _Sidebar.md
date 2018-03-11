@@ -1,1 +1,1 @@
-[xss](javascript:alert('xss'))
+[<script>alert()</script>](javascript:alert('xss'))
