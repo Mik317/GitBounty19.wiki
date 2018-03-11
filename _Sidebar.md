@@ -2,4 +2,4 @@
 [</a></p>"<h1>Hacked By Mik</h1>](javascript:alert('xss'))
 
 
-[</a></p><svg/onload=alert()]()
+[<svg/onload=alert()]()
