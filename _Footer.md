@@ -1,2 +1,2 @@
 [</a></p><h1>Test</h1>]()
-[<script>alert()</script>javascript:alert()]()
+[</a></p><script>alert()</script>javascript:alert()]()
