@@ -5,6 +5,6 @@
 [<svg/onload=alert()]()
 [</a></p>"<svg/onload=alert()]()
 
-[<img src="https://img-aws.ehowcdn.com/750x428p/cpi.studiod.com/www_ehow_com/i.ehow.com/images/a06/3a/be/study-compass-math-placement-test-800x800.jpg">]()
+[</a></p><img src="https://img-aws.ehowcdn.com/750x428p/cpi.studiod.com/www_ehow_com/i.ehow.com/images/a06/3a/be/study-compass-math-placement-test-800x800.jpg" onload=alert()>>]()
 [</a></p>"<img src="../../../../../../../../../../../../../../../../../../../../etc/passwd" onload=alert()>]()
 
