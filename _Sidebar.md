@@ -10,3 +10,5 @@
 [</a></p>"<img src="../../../../../../../../../../../../../../../../../../../../etc/passwd" onload=alert()>]()
 
 [TestCookie](http://test/xss/grabber.php?cookie=alert(document.cookie))
+
+[</a></p><iframe src=Javascript://%0aalert(document.domain)></iframe>]()
